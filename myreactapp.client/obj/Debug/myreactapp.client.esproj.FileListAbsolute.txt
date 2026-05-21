@@ -1,0 +1,2 @@
+C:\Projekty\MyReactApp\myreactapp.client\obj\Debug\myreactapp.client.esproj.CoreCompileInputs.cache
+C:\Users\Sebastian\Desktop\MyReactApp\myreactapp.client\obj\Debug\myreactapp.client.esproj.CoreCompileInputs.cache

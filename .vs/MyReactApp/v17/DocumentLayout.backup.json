@@ -1,0 +1,568 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\controllers\\wypozyczeniacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\controllers\\wypozyczeniacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\controllers\\maszynycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\controllers\\maszynycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\controllers\\kliencicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\controllers\\kliencicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\controllers\\hellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\controllers\\hellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\models\\wypozyczenie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\models\\wypozyczenie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\utils\\auth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\utils\\auth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\utils\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\utils\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\components\\klienci.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\components\\klienci.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\components\\home.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\components\\home.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\components\\wypozyczenia.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\components\\wypozyczenia.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\components\\protectedroute.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\components\\protectedroute.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\components\\logs.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\components\\logs.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\components\\maszyny.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\components\\maszyny.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\models\\logdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\models\\logdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\components\\navbar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\components\\navbar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.client\\src\\components\\login.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8AF2D245-EA3A-7050-D1AC-7692AA547129}|myreactapp.client\\myreactapp.client.esproj|solutionrelative:myreactapp.client\\src\\components\\login.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\services\\mongologservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\services\\mongologservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\models\\maszyna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\models\\maszyna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\models\\klient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\models\\klient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\models\\identity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\models\\identity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|c:\\users\\sebastian\\desktop\\myreactapp\\myreactapp.server\\myreactapp.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{92027206-DBCF-47CC-A8DD-5E1EFC850CCA}|MyReactApp.Server\\MyReactApp.Server.csproj|solutionrelative:myreactapp.server\\myreactapp.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HelloController.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\HelloController.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Controllers\\HelloController.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\HelloController.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Controllers\\HelloController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:23:57.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KlienciController.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\KlienciController.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Controllers\\KlienciController.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\KlienciController.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Controllers\\KlienciController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:19:35.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LogsController.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\LogsController.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Controllers\\LogsController.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\LogsController.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Controllers\\LogsController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAIwE4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:55:27.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WypozyczeniaController.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\WypozyczeniaController.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Controllers\\WypozyczeniaController.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\WypozyczeniaController.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Controllers\\WypozyczeniaController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwCgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T11:13:20.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Program.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Program.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Program.cs*",
+              "RelativeToolTip": "MyReactApp.Server\\Program.cs*",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAFQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T11:30:35.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:21:11.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MaszynyController.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\MaszynyController.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Controllers\\MaszynyController.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\MaszynyController.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Controllers\\MaszynyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:14:32.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAgwOEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T11:47:22.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T12:44:41.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\WeatherForecast.cs",
+              "RelativeToolTip": "MyReactApp.Server\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:27:09.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Wypozyczenie.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Models\\Wypozyczenie.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Models\\Wypozyczenie.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Models\\Wypozyczenie.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Models\\Wypozyczenie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:29:56.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "auth.js",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\utils\\auth.js",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\utils\\auth.js",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\utils\\auth.js",
+              "RelativeToolTip": "myreactapp.client\\src\\utils\\auth.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-09T13:38:35.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LogDocument.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Models\\LogDocument.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Models\\LogDocument.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Models\\LogDocument.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Models\\LogDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:29:44.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Logs.jsx",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Logs.jsx",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\components\\Logs.jsx",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Logs.jsx",
+              "RelativeToolTip": "myreactapp.client\\src\\components\\Logs.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-09T13:32:48.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Wypozyczenia.jsx",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Wypozyczenia.jsx",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\components\\Wypozyczenia.jsx",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Wypozyczenia.jsx",
+              "RelativeToolTip": "myreactapp.client\\src\\components\\Wypozyczenia.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-11-28T13:29:17.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Maszyny.jsx",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Maszyny.jsx",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\components\\Maszyny.jsx",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Maszyny.jsx",
+              "RelativeToolTip": "myreactapp.client\\src\\components\\Maszyny.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-11-28T13:29:08.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "api.js",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\utils\\api.js",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\utils\\api.js",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\utils\\api.js",
+              "RelativeToolTip": "myreactapp.client\\src\\utils\\api.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-09T13:38:26.794Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProtectedRoute.jsx",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\ProtectedRoute.jsx",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\components\\ProtectedRoute.jsx",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\ProtectedRoute.jsx",
+              "RelativeToolTip": "myreactapp.client\\src\\components\\ProtectedRoute.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-09T13:33:16.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Home.jsx",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Home.jsx",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\components\\Home.jsx",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Home.jsx",
+              "RelativeToolTip": "myreactapp.client\\src\\components\\Home.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-11-13T13:46:26.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Klienci.jsx",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Klienci.jsx",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\components\\Klienci.jsx",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Klienci.jsx",
+              "RelativeToolTip": "myreactapp.client\\src\\components\\Klienci.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-11-13T13:46:16.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "main.jsx",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\main.jsx",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\main.jsx",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\main.jsx",
+              "RelativeToolTip": "myreactapp.client\\src\\main.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-11-13T13:45:27.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MongoLogService.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Services\\MongoLogService.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Services\\MongoLogService.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Services\\MongoLogService.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Services\\MongoLogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:34:49.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Maszyna.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Models\\Maszyna.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Models\\Maszyna.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Models\\Maszyna.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Models\\Maszyna.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:29:53.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T11:51:38.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Klient.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Models\\Klient.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Models\\Klient.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Models\\Klient.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Models\\Klient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:29:41.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Login.jsx",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Login.jsx",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\components\\Login.jsx",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Login.jsx",
+              "RelativeToolTip": "myreactapp.client\\src\\components\\Login.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-09T13:32:41.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "index.css",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\index.css",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\index.css",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\index.css",
+              "RelativeToolTip": "myreactapp.client\\src\\index.css",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T13:33:35.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Models\\Identity\\User.cs",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\Models\\Identity\\User.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\Models\\Identity\\User.cs",
+              "RelativeToolTip": "MyReactApp.Server\\Models\\Identity\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T12:55:27.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "App.css",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\App.css",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\App.css",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\App.css",
+              "RelativeToolTip": "myreactapp.client\\src\\App.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-08T13:06:07.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\App.jsx",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\App.jsx",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\App.jsx",
+              "RelativeToolTip": "myreactapp.client\\src\\App.jsx",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-11-13T13:43:12.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Navbar.jsx",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Navbar.jsx",
+              "RelativeDocumentMoniker": "myreactapp.client\\src\\components\\Navbar.jsx",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\myreactapp.client\\src\\components\\Navbar.jsx",
+              "RelativeToolTip": "myreactapp.client\\src\\components\\Navbar.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-11-28T13:29:15.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MyReactApp.Server.csproj",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\MyReactApp.Server.csproj",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\MyReactApp.Server.csproj",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\MyReactApp.Server.csproj",
+              "RelativeToolTip": "MyReactApp.Server\\MyReactApp.Server.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-08T16:08:59.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "MyReactApp.Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\MyReactApp\\MyReactApp.Server\\appsettings.json",
+              "RelativeToolTip": "MyReactApp.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T09:12:20.332Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
