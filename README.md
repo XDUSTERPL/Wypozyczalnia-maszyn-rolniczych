@@ -2,7 +2,7 @@
 
 Zespołowy projekt aplikacji webowej do zarządzania wypożyczalnią maszyn rolniczych.
 
-Projekt umożliwia obsługę procesu wypożyczania oraz zarządzanie danymi użytkowników i zasobami systemu.
+Projekt umożliwia obsługę procesu wypożyczania oraz zarządzanie danymi klientów i ofertą dostępnych maszyn.
 
 ## Technologie
 
